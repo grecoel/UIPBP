@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1020660012550",
+    "project_id": "mahasiswfbmkkv",
+    "storage_bucket": "mahasiswfbmkkv.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1020660012550:android:807f0aa4c6614d6980d587",
+        "android_client_info": {
+          "package_name": "com.gegecputra.firebaseMMKV"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZH6GpDMk42zNLnEEuCK88Blv0o9LF46A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
